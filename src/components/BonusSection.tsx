@@ -5,17 +5,20 @@ export const BonusSection = () => {
         {
             title: "Guía Rápida: Dulces Sin Culpa",
             price: "$19.90",
-            description: "Adapta tus postres favoritos a tu día a día sin romper la dieta."
+            description: "Adapta tus postres favoritos a tu día a día sin romper la dieta.",
+            image: "/bonus_guide_pink.png"
         },
         {
             title: "Ingredientes Inteligentes",
             price: "$14.90",
-            description: "Aprende a sustituir el azúcar y las harinas refinadas correctamente."
+            description: "Aprende a sustituir el azúcar y las harinas refinadas correctamente.",
+            image: "/bonus_ingredients_green.png"
         },
         {
             title: "Ideas Express 5 Minutos",
             price: "$12.90",
-            description: "Postres rápidos para cuando el antojo ataca y no tienes tiempo."
+            description: "Postres rápidos para cuando el antojo ataca y no tienes tiempo.",
+            image: "/bonus_ideas_yellow.png"
         }
     ];
 
@@ -42,16 +45,11 @@ export const BonusSection = () => {
 
                             {/* Image Container */}
                             <div className="w-full aspect-[4/5] bg-stone-100 rounded-[1.5rem] mb-6 overflow-hidden relative group-hover:shadow-inner">
-                                <div className={`w-full h-full bg-gradient-to-br ${index === 0 ? 'from-pink-100 to-rose-200' :
-                                    index === 1 ? 'from-green-100 to-emerald-200' :
-                                        'from-yellow-100 to-amber-200'
-                                    } flex items-center justify-center p-6 relative`}>
-                                    {/* Inner border/decoration */}
-                                    <div className="absolute inset-4 border-2 border-white/50 rounded-xl"></div>
-                                    <span className="font-black text-white/40 text-6xl select-none">
-                                        {index + 1}
-                                    </span>
-                                </div>
+                                <img
+                                    src={bonus.image}
+                                    alt={bonus.title}
+                                    className="w-full h-full object-cover"
+                                />
                             </div>
 
                             <div className="px-2 pb-4">

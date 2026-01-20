@@ -14,7 +14,7 @@ export const AuthorSection = () => {
                     </h2>
 
                     <h3 className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-rose-600 mb-4">
-                        Isabela Castilho
+                        Sofía Martínez
                     </h3>
 
                     <p className="text-stone-500 text-sm italic mb-8">
@@ -48,7 +48,7 @@ export const AuthorSection = () => {
                         <div className="absolute inset-0 bg-gradient-to-tr from-purple-500 to-rose-500 rounded-full blur opacity-50 group-hover:opacity-75 transition-opacity"></div>
                         <img
                             src="/author_portrait.png"
-                            alt="Isabela Castilho"
+                            alt="Sofía Martínez"
                             className="w-24 h-24 rounded-full border-4 border-white shadow-xl relative z-10 object-cover"
                         />
                     </div>

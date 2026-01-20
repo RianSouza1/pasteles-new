@@ -1,6 +1,10 @@
 import { ShieldCheck } from 'lucide-react';
 
 export const GuaranteeSection = () => {
+    const scrollToPricing = () => {
+        document.getElementById('oferta')?.scrollIntoView({ behavior: 'smooth' });
+    };
+
     return (
         <div className="bg-white pt-8 pb-4">
             {/* Guarantee Block */}
@@ -19,7 +23,9 @@ export const GuaranteeSection = () => {
                         Si no te gusta o no cumple tus expectativas, te devolvemos tu dinero. Sin preguntas.
                     </p>
 
-                    <button className="w-full bg-rose-500 hover:bg-rose-600 text-white font-extrabold py-4 px-8 rounded-full shadow-lg transform transition hover:scale-105 active:scale-95 text-lg uppercase tracking-wide">
+                    <button
+                        onClick={scrollToPricing}
+                        className="cursor-pointer w-full bg-rose-500 hover:bg-rose-600 text-white font-extrabold py-4 px-8 rounded-full shadow-lg transform transition hover:scale-105 active:scale-95 text-lg uppercase tracking-wide">
                         ¡Quiero Probar Sin Riesgo!
                     </button>
                 </div>

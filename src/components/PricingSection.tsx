@@ -11,7 +11,7 @@ export const PricingSection = () => {
     };
 
     return (
-        <div className="py-16 bg-gradient-to-b from-stone-50 to-rose-100/50">
+        <div id="oferta" className="py-16 bg-gradient-to-b from-stone-50 to-rose-100/50">
             <div className="container mx-auto px-4 max-w-5xl">
 
                 <div className="text-center mb-12">
@@ -86,6 +86,14 @@ export const PricingSection = () => {
                             <div className="flex items-start gap-3">
                                 <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
                                 <span className="text-stone-700 font-bold text-sm">Todo lo del Pack Inicial</span>
+                            </div>
+                            <div className="flex items-start gap-3">
+                                <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
+                                <span className="text-stone-700 font-bold text-sm">+ 30 recetas únicas de verdad</span>
+                            </div>
+                            <div className="flex items-start gap-3">
+                                <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
+                                <span className="text-stone-700 font-bold text-sm">Un bonus secreto de $19.00</span>
                             </div>
                             <div className="flex items-start gap-3">
                                 <div className="bg-rose-100 p-1 rounded-full"><Star className="w-4 h-4 text-rose-600" /></div>

@@ -1,6 +1,10 @@
-import { Play, Cake } from 'lucide-react';
+import { Play } from 'lucide-react';
 
 export const HeaderSection = () => {
+    const scrollToPricing = () => {
+        document.getElementById('oferta')?.scrollIntoView({ behavior: 'smooth' });
+    };
+
     return (
         <div className="bg-stone-50 pb-8">
             {/* Top Warning Bar */}
@@ -11,29 +15,16 @@ export const HeaderSection = () => {
 
             <div className="container mx-auto px-4 pt-6 text-center max-w-lg">
                 {/* Main Headline */}
-                <h1 className="text-3xl md:text-5xl font-extrabold text-amber-900 mb-2 leading-tight">
-                    Pasteles <span className="text-rose-500">sin culpa</span>
+                <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-amber-900 mb-4 leading-tight text-balance">
+                    +50 recetas de pasteles para comer <span className="text-rose-500">sin culpa</span>: opciones sin gluten, sin lácteos y sin azúcar, irresistibles de verdad + BONUS 🎁
                 </h1>
 
-                <p className="text-amber-800/80 mb-6 text-lg font-medium">
-                    Dulces deliciosos y saludables, sin azúcar y sin remordimientos.
+                <p className="text-amber-800/80 mb-8 text-sm md:text-base lg:text-lg font-medium leading-relaxed text-balance">
+                    Pasteles “prohibidos” que sí puedes comer. Más de 50 recetas fáciles, sin azúcar, con opciones sin gluten y sin leche.
                 </p>
 
                 {/* Benefits List (Sub-headline) */}
-                <div className="flex flex-col items-center space-y-3 mb-8 text-sm md:text-base font-medium text-amber-900">
-                    <div className="flex items-center gap-2">
-                        <Cake className="w-5 h-5 text-rose-500" />
-                        <span>Postres deliciosos y equilibrados</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                        <Cake className="w-5 h-5 text-rose-500" />
-                        <span>Fáciles de preparar en casa</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                        <Cake className="w-5 h-5 text-rose-500" />
-                        <span>Ideal para reducir el azúcar</span>
-                    </div>
-                </div>
+                {/* Benefits List removed as per user request */}
 
                 {/* Video Placeholder */}
                 <div className="relative w-full aspect-[9/16] max-w-[280px] mx-auto bg-stone-900 rounded-2xl shadow-2xl overflow-hidden mb-8 group border-4 border-white ring-1 ring-stone-200">
@@ -48,7 +39,9 @@ export const HeaderSection = () => {
                 </div>
 
                 {/* CTA Button */}
-                <button className="w-full bg-rose-500 hover:bg-rose-600 text-white font-extrabold py-4 px-6 rounded-full shadow-rose-200 shadow-xl transform transition hover:scale-105 active:scale-95 text-lg uppercase tracking-wide mb-4">
+                <button
+                    onClick={scrollToPricing}
+                    className="cursor-pointer w-full bg-rose-500 hover:bg-rose-600 text-white font-extrabold py-4 px-6 rounded-full shadow-rose-200 shadow-xl transform transition hover:scale-105 active:scale-95 text-lg uppercase tracking-wide mb-4">
                     QUIERO MIS PASTELES SIN CULPA
                 </button>
 
