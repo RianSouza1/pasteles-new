@@ -29,7 +29,7 @@ export const PricingSection = () => {
 
                     {/* PLAN 1: BÁSICO ($2.99) */}
                     <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 border border-stone-200 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 flex flex-col h-full relative z-0">
-                        <h3 className="text-xl font-bold text-stone-700 mb-2">Pack Inicial</h3>
+                        <h3 className="text-xl font-bold text-stone-700 mb-2">Plan Inicial</h3>
                         <p className="text-sm text-stone-500 mb-6 min-h-[40px]">
                             Ideal para probar tus primeras recetas sin culpa.
                         </p>
@@ -52,6 +52,14 @@ export const PricingSection = () => {
                                 <Check className="w-5 h-5 text-stone-300 flex-shrink-0" />
                                 <span className="text-stone-400 text-sm line-through">Bonos Exclusivos</span>
                             </div>
+                            <div className="flex items-start gap-3">
+                                <Check className="w-5 h-5 text-green-500 flex-shrink-0" />
+                                <span className="text-stone-600 text-sm">Garantía de 7 días</span>
+                            </div>
+                            <div className="flex items-start gap-3">
+                                <X className="w-5 h-5 text-red-500 flex-shrink-0" />
+                                <span className="text-red-500 text-sm">Sin beneficios del Plan Completo</span>
+                            </div>
                         </div>
 
                         <button
@@ -69,7 +77,7 @@ export const PricingSection = () => {
                             <Sparkles className="w-3 h-3" /> Recomendado
                         </div>
 
-                        <h3 className="text-2xl font-black text-rose-500 mb-2">Pack Completo</h3>
+                        <h3 className="text-2xl font-black text-rose-500 mb-2">Plan Completo</h3>
                         <p className="text-sm text-stone-500 mb-6 min-h-[40px]">
                             La experiencia definitiva con todos los regalos incluidos.
                         </p>
@@ -82,10 +90,16 @@ export const PricingSection = () => {
                             🔥 Oferta por tiempo limitado
                         </p>
 
+                        <div className="flex items-center gap-2 mb-6 bg-rose-50 p-2 rounded-lg border border-rose-100 justify-center">
+                            <p className="text-xs font-bold text-rose-700">
+                                <span className="font-black">842 personas</span> eligieron esta oferta hoy
+                            </p>
+                        </div>
+
                         <div className="space-y-4 mb-8 flex-grow">
                             <div className="flex items-start gap-3">
                                 <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
-                                <span className="text-stone-700 font-bold text-sm">Todo lo del Pack Inicial</span>
+                                <span className="text-stone-700 font-bold text-sm">Todo lo del Plan Inicial</span>
                             </div>
                             <div className="flex items-start gap-3">
                                 <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
@@ -107,13 +121,21 @@ export const PricingSection = () => {
                                 <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
                                 <span className="text-stone-700 font-medium text-sm">Recetas Express</span>
                             </div>
+                            <div className="flex items-start gap-3">
+                                <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
+                                <span className="text-stone-700 font-medium text-sm">Garantía de 7 días</span>
+                            </div>
+                            <div className="flex items-start gap-3">
+                                <div className="bg-rose-100 p-1 rounded-full"><Check className="w-4 h-4 text-rose-600" /></div>
+                                <span className="text-stone-700 font-bold text-sm">Acceso Inmediato y Permanente</span>
+                            </div>
                         </div>
 
                         <a
                             href="https://pay.hotmart.com/E102585894X?off=njapggib&checkoutMode=10"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="block w-full bg-gradient-to-r from-rose-500 to-rose-600 hover:from-rose-600 hover:to-rose-700 text-white font-black text-center py-4 rounded-xl shadow-lg shadow-rose-200 transition-all transform hover:scale-[1.02] group"
+                            className="block w-full bg-gradient-to-r from-rose-500 to-rose-600 hover:from-rose-600 hover:to-rose-700 text-white font-black text-center py-4 rounded-xl shadow-lg shadow-rose-200 transition-all transform hover:scale-[1.02] group animate-pulse-scale"
                         >
                             <span className="flex items-center justify-center gap-2">
                                 QUIERO ACCESO TOTAL <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -151,7 +173,7 @@ export const PricingSection = () => {
                             </h3>
 
                             <p className="text-stone-600 mb-6">
-                                ¿Te gustaría llevarte el <strong className="text-rose-600">Pack Completo</strong> (con todos los bonos) por un precio super especial?
+                                ¿Te gustaría llevarte el <strong className="text-rose-600">Plan Completo</strong> (con todos los bonos) por un precio super especial?
                             </p>
 
                             <div className="bg-rose-50 rounded-xl p-4 mb-6 border border-rose-100">
@@ -174,7 +196,7 @@ export const PricingSection = () => {
                                     href="https://pay.hotmart.com/E102585894X?off=9wftgric&checkoutMode=10"
                                     className="block w-full text-stone-400 hover:text-stone-600 text-xs font-medium py-2 underline transition"
                                 >
-                                    No gracias, solo quiero el pack de 20 recetas por $2.99
+                                    No gracias, solo quiero el plan de 20 recetas por $2.99
                                 </a>
                             </div>
                         </div>

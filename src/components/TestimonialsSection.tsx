@@ -1,4 +1,7 @@
 import { Star, Quote, CheckCircle } from 'lucide-react';
+import mariaImg from '../assets/testimonial_maria.png';
+import carlaImg from '../assets/testimonial_carla.png';
+import sofiaImg from '../assets/testimonial_sofia.png';
 
 export const TestimonialsSection = () => {
     const testimonials = [
@@ -7,21 +10,21 @@ export const TestimonialsSection = () => {
             role: "Mamá y Repostera Amateur",
             text: "No pensé que un pastel sin azúcar pudiera ser tan rico. Mis hijos lo aman y yo estoy tranquila dándoles algo saludable.",
             rating: 5,
-            image: "/testimonial_maria.png"
+            image: mariaImg
         },
         {
             name: "Carla P.",
             role: "Compró hace 1 semana",
             text: "Mi familia ni notó la diferencia. ¡Les encantó! Es increíble cómo la textura queda igualita a los pasteles normales.",
             rating: 5,
-            image: "/testimonial_carla.png"
+            image: carlaImg
         },
         {
             name: "Sofia R.",
             role: "Perdió 5kg este mes",
             text: "Por fin puedo disfrutar un postre sin sentir culpa. Las recetas son súper fáciles de seguir, incluso para mí que no sé cocinar.",
             rating: 5,
-            image: "/testimonial_sofia.png"
+            image: sofiaImg
         }
     ];
 
@@ -78,9 +81,9 @@ export const TestimonialsSection = () => {
                 <div className="mt-12 flex justify-center">
                     <div className="bg-white py-3 px-6 rounded-full shadow-sm border border-stone-200 flex items-center gap-3">
                         <div className="flex -space-x-3">
-                            <img src="/testimonial_maria.png" className="w-8 h-8 rounded-full border-2 border-white object-cover" />
-                            <img src="/testimonial_carla.png" className="w-8 h-8 rounded-full border-2 border-white object-cover" />
-                            <img src="/testimonial_sofia.png" className="w-8 h-8 rounded-full border-2 border-white object-cover" />
+                            <img src={mariaImg} className="w-8 h-8 rounded-full border-2 border-white object-cover" />
+                            <img src={carlaImg} className="w-8 h-8 rounded-full border-2 border-white object-cover" />
+                            <img src={sofiaImg} className="w-8 h-8 rounded-full border-2 border-white object-cover" />
                         </div>
                         <span className="text-sm font-bold text-stone-600">
                             Reseñas 100% Verificadas

@@ -6,6 +6,7 @@ import { PricingSection } from './components/PricingSection';
 import { GuaranteeSection } from './components/GuaranteeSection';
 import { AuthorSection } from './components/AuthorSection';
 import { FAQSection } from './components/FAQSection';
+import { PurchaseNotifications } from './components/PurchaseNotifications';
 
 function App() {
   return (
@@ -13,11 +14,12 @@ function App() {
       <HeaderSection />
       <BenefitsSection />
       <BonusSection />
-      <TestimonialsSection />
       <PricingSection />
+      <TestimonialsSection />
       <AuthorSection />
       <FAQSection />
       <GuaranteeSection />
+      <PurchaseNotifications />
     </div>
   )
 }

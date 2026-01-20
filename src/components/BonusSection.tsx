@@ -1,4 +1,7 @@
 import { Gift } from 'lucide-react';
+import bonusGuide from '../assets/bonus_guide_pink.png';
+import bonusIngredients from '../assets/bonus_ingredients_green.png';
+import bonusIdeas from '../assets/bonus_ideas_yellow.png';
 
 export const BonusSection = () => {
     const bonuses = [
@@ -6,19 +9,19 @@ export const BonusSection = () => {
             title: "Guía Rápida: Dulces Sin Culpa",
             price: "$19.90",
             description: "Adapta tus postres favoritos a tu día a día sin romper la dieta.",
-            image: "/bonus_guide_pink.png"
+            image: bonusGuide
         },
         {
             title: "Ingredientes Inteligentes",
             price: "$14.90",
             description: "Aprende a sustituir el azúcar y las harinas refinadas correctamente.",
-            image: "/bonus_ingredients_green.png"
+            image: bonusIngredients
         },
         {
             title: "Ideas Express 5 Minutos",
             price: "$12.90",
             description: "Postres rápidos para cuando el antojo ataca y no tienes tiempo.",
-            image: "/bonus_ideas_yellow.png"
+            image: bonusIdeas
         }
     ];
 

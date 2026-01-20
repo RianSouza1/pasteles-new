@@ -1,4 +1,5 @@
 // Imports removed as they were unused
+import authorImg from '../assets/author_portrait.png';
 
 
 export const AuthorSection = () => {
@@ -47,7 +48,7 @@ export const AuthorSection = () => {
                     <div className="relative inline-block">
                         <div className="absolute inset-0 bg-gradient-to-tr from-purple-500 to-rose-500 rounded-full blur opacity-50 group-hover:opacity-75 transition-opacity"></div>
                         <img
-                            src="/author_portrait.png"
+                            src={authorImg}
                             alt="Sofía Martínez"
                             className="w-24 h-24 rounded-full border-4 border-white shadow-xl relative z-10 object-cover"
                         />
